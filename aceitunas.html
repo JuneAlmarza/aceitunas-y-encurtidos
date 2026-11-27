@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aceitunas · OLIBAI</title>
+  <meta name="description" content="Aceitunas y encurtidos curados y aliñados en Vitoria-Gasteiz. Encuéntranos en los mercados de Vitoria-Gasteiz, Estella y Haro.">
+  <link rel="preload" href="assets/fonts/Dosis-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261126">
+  <script>try{if(localStorage.getItem("olibai-bar-closed")==="1")document.documentElement.classList.add("bar-closed")}catch(e){}</script>
+</head>
+<body>
+  <div class="market-bar" role="region" aria-label="Mercados">
+    <a href="contacto.html#mercados"><span class="mb-k">Encuéntranos</span> <span class="mb-d">JUEVES · Vitoria-Gasteiz (Plaza Santa Bárbara) y Estella</span> <span class="mb-s" aria-hidden="true">✦</span> <span class="mb-d">SÁBADO · Haro</span> <span class="mb-l">Ver horarios →</span></a>
+    <button class="market-bar__close" type="button" aria-label="Cerrar aviso de mercados">✕</button>
+  </div>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/svg/logotipo-completo.svg" alt="OLIBAI aceitunas y encurtidos" width="236" height="52"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+    <nav class="nav" id="site-nav" aria-label="Principal">
+      <a href="fabrica.html">La fábrica</a>
+      <div class="nav-drop is-current">
+        <button class="nav-drop__btn" type="button" aria-expanded="false" aria-controls="nav-productos">Productos <span class="nav-drop__caret" aria-hidden="true"></span></button>
+        <ul class="nav-drop__menu" id="nav-productos">
+          <li><a href="aceitunas.html" aria-current="page">Aceitunas</a></li>
+          <li><a href="encurtidos.html">Encurtidos</a></li>
+          <li><a href="despensa.html">La despensa</a></li>
+        </ul>
+      </div>
+      <a href="recetas.html">Recetas y maridajes</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-intro">
+      <div class="page-intro__main">
+        <span class="label">(Marca de la casa)</span>
+        <h1>Aceitunas</h1>
+        <div class="lede"><p>Diez variedades seleccionadas en Andalucía y Extremadura y curadas sin prisas en nuestra fábrica de Vitoria-Gasteiz. De la manzanilla de Cáceres a las negras sin hueso o las rellenas de anchoa: cada una con su tiempo de salmuera y su aliño de la casa, con ajo, laurel, romero o guindilla. Pruébalas en el puesto y llévate la que más te guste.</p></div>
+      </div>
+      <div class="page-intro__aside">
+      <div class="tools">
+        <div class="filter" data-filter="precio">
+          <button type="button" aria-expanded="false">Precio <span aria-hidden="true">▾</span></button>
+          <menu>
+            <li><button type="button" data-sort="asc">Ascendente</button></li>
+            <li><button type="button" data-sort="desc">Descendente</button></li>
+          </menu>
+        </div>
+        <div class="filter" data-filter="peso">
+          <button type="button" aria-expanded="false">Peso <span aria-hidden="true">▾</span></button>
+          <menu>
+            <li><button type="button" data-sort="asc">Ascendente</button></li>
+            <li><button type="button" data-sort="desc">Descendente</button></li>
+          </menu>
+        </div>
+        <div class="filter" data-filter="popularidad">
+          <button type="button" aria-expanded="false">Popularidad <span aria-hidden="true">▾</span></button>
+          <menu>
+            <li><button type="button" data-sort="desc">Más popular</button></li>
+          </menu>
+        </div>
+      </div>
+      </div>
+    </section>
+    <section class="wrap" style="padding-bottom:120px">
+      <div class="grid grid-5" data-catalog="assets/data/aceitunas.json"></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-logo" href="index.html" aria-label="OLIBAI, volver al inicio"></a>
+    <div class="footer-cols">
+      <nav class="footer-col" aria-label="Productos">
+        <p>Productos</p>
+        <a href="aceitunas.html">Aceitunas</a>
+        <a href="encurtidos.html">Encurtidos</a>
+        <a href="despensa.html">La Despensa</a>
+        <a class="is-sub" href="despensa.html?tipo=conservas">Conservas</a>
+        <a class="is-sub" href="despensa.html?tipo=deshidratados">Deshidratados</a>
+        <a class="is-sub" href="despensa.html?tipo=especias">Especias</a>
+      </nav>
+      <div class="footer-col">
+        <p>Textos legales</p>
+        <a href="#">Aviso Legal</a>
+        <a href="#">Política de Privacidad</a>
+        <a href="#">Política de Cookies</a>
+      </div>
+      <div class="footer-col">
+        <p>Fábrica</p>
+        <address>C/Artapadura 7-B<br>Pabellón nº1,<br>01013 Vitoria-Gasteiz,<br>Álava/Araba</address>
+      </div>
+    </div>
+    <div class="footer-contact">
+      <p style="margin:0"><b>TELÉFONO Y WHATSAPP:</b><a href="tel:+34628591140">628 591 140</a></p>
+      <p style="margin:0"><b>CORREO:</b><a href="mailto:info@aceitunasyencurtidosolibai.com">info@aceitunasyencurtidosolibai.com</a></p>
+    </div>
+  </footer>
+  <script src="assets/js/vendor/lenis.min.js"></script>
+  <script src="assets/js/site.js?v=20261126"></script>
+</body>
+</html>

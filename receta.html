@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Receta · OLIBAI</title>
+  <meta name="description" content="Aceitunas y encurtidos curados y aliñados en Vitoria-Gasteiz. Encuéntranos en los mercados de Vitoria-Gasteiz, Estella y Haro.">
+  <link rel="preload" href="assets/fonts/Dosis-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261126">
+  <script>try{if(localStorage.getItem("olibai-bar-closed")==="1")document.documentElement.classList.add("bar-closed")}catch(e){}</script>
+</head>
+<body>
+  <div class="market-bar" role="region" aria-label="Mercados">
+    <a href="contacto.html#mercados"><span class="mb-k">Encuéntranos</span> <span class="mb-d">JUEVES · Vitoria-Gasteiz (Plaza Santa Bárbara) y Estella</span> <span class="mb-s" aria-hidden="true">✦</span> <span class="mb-d">SÁBADO · Haro</span> <span class="mb-l">Ver horarios →</span></a>
+    <button class="market-bar__close" type="button" aria-label="Cerrar aviso de mercados">✕</button>
+  </div>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/svg/logotipo-completo.svg" alt="OLIBAI aceitunas y encurtidos" width="236" height="52"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+    <nav class="nav" id="site-nav" aria-label="Principal">
+      <a href="fabrica.html">La fábrica</a>
+      <div class="nav-drop">
+        <button class="nav-drop__btn" type="button" aria-expanded="false" aria-controls="nav-productos">Productos <span class="nav-drop__caret" aria-hidden="true"></span></button>
+        <ul class="nav-drop__menu" id="nav-productos">
+          <li><a href="aceitunas.html">Aceitunas</a></li>
+          <li><a href="encurtidos.html">Encurtidos</a></li>
+          <li><a href="despensa.html">La despensa</a></li>
+        </ul>
+      </div>
+      <a href="recetas.html" aria-current="page">Recetas y maridajes</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <main class="page">
+    <article class="recipe" data-recipe>
+      <figure class="recipe__photo" style="margin:0"><img src="" alt=""></figure>
+      <div>
+        <h1 class="h1" style="margin-bottom:18px"></h1>
+        <div class="recipe__actions">
+          <button class="pill" type="button" data-print>Imprimir</button>
+          <button class="pill" type="button" data-share>Compartir</button>
+        </div>
+        <div class="recipe__desc"></div>
+        <dl class="recipe__meta">
+          <div><dt>Preparación</dt><dd data-prep></dd></div>
+          <div><dt>Cocción</dt><dd data-cook></dd></div>
+          <div><dt>Raciones</dt><dd data-serves></dd></div>
+        </dl>
+        <h2>Ingredientes</h2>
+        <ul class="ingredients"></ul>
+        <h2>Elaboración</h2>
+        <ol class="method"></ol>
+        <aside class="pairing on-green">
+          <span class="label">(Maridaje)</span>
+          <p data-pairing></p>
+        </aside>
+      </div>
+    </article>
+    <section class="more-recipes">
+      <h2>Más recetas</h2>
+      <div class="grid grid-4" data-more-recipes></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-logo" href="index.html" aria-label="OLIBAI, volver al inicio"></a>
+    <div class="footer-cols">
+      <nav class="footer-col" aria-label="Productos">
+        <p>Productos</p>
+        <a href="aceitunas.html">Aceitunas</a>
+        <a href="encurtidos.html">Encurtidos</a>
+        <a href="despensa.html">La Despensa</a>
+        <a class="is-sub" href="despensa.html?tipo=conservas">Conservas</a>
+        <a class="is-sub" href="despensa.html?tipo=deshidratados">Deshidratados</a>
+        <a class="is-sub" href="despensa.html?tipo=especias">Especias</a>
+      </nav>
+      <div class="footer-col">
+        <p>Textos legales</p>
+        <a href="#">Aviso Legal</a>
+        <a href="#">Política de Privacidad</a>
+        <a href="#">Política de Cookies</a>
+      </div>
+      <div class="footer-col">
+        <p>Fábrica</p>
+        <address>C/Artapadura 7-B<br>Pabellón nº1,<br>01013 Vitoria-Gasteiz,<br>Álava/Araba</address>
+      </div>
+    </div>
+    <div class="footer-contact">
+      <p style="margin:0"><b>TELÉFONO Y WHATSAPP:</b><a href="tel:+34628591140">628 591 140</a></p>
+      <p style="margin:0"><b>CORREO:</b><a href="mailto:info@aceitunasyencurtidosolibai.com">info@aceitunasyencurtidosolibai.com</a></p>
+    </div>
+  </footer>
+  <script src="assets/js/vendor/lenis.min.js"></script>
+  <script src="assets/js/site.js?v=20261126"></script>
+</body>
+</html>
