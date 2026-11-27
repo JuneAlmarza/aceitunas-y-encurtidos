@@ -487,7 +487,7 @@ p:last-child { margin-bottom: 0; }
 .herb b { display: block; margin-bottom: 8px; font: var(--t-s1); }
 .herb span { font: var(--t-b1); }
 
-.visit { display: flex; flex-direction: row; justify-content: center; align-items: center; padding: 30px 0 40px 0;}
+.visit { display: flex; flex-direction: row; justify-content: center; align-items: center; padding: 60px 0 80px 0;}
 .visit__img { width: 100%; height: 100%; object-fit: cover; max-width: 50%; }
 .visit img { width: 90%; }
 .visit__text { padding: 100px var(--pad); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
