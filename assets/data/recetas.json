@@ -1,0 +1,233 @@
+[
+  {
+    "id": "gilda-clasica",
+    "titulo": "Gilda clásica",
+    "categoria": "aceitunas",
+    "dieta": ["alta-proteina"],
+    "imagen": "assets/img/receta-gilda.jpg",
+    "imagenGrande": "assets/img/receta-gilda-grande.jpg",
+    "resumen": [
+      "El pintxo más famoso de Donostia: verde, salado y un poco picante, como la Gilda de la película.",
+      "Con nuestras manzanillas sin hueso y nuestras piparras encurtidas se monta en un minuto y no falla nunca."
+    ],
+    "preparacion": "10 min",
+    "coccion": "Sin cocción",
+    "raciones": "6 gildas",
+    "ingredientes": [
+      "6 aceitunas manzanilla sin hueso Olibai",
+      "12 piparras encurtidas Olibai",
+      "6 filetes de anchoa en aceite",
+      "Aceite de oliva virgen extra",
+      "6 palillos de brocheta"
+    ],
+    "pasos": [
+      "Escurre las aceitunas y las piparras y sécalas un poco con papel de cocina.",
+      "Si las piparras son muy largas, córtalas por la mitad.",
+      "Pincha en cada palillo una aceituna, un filete de anchoa doblado y dos piparras.",
+      "Riega con un hilo de aceite de oliva virgen extra y sirve al momento."
+    ],
+    "maridaje": "Con un vermut rojo con hielo y una rodaja de naranja."
+  },
+  {
+    "id": "fusion-aceitunas-queso",
+    "titulo": "Fusión de aceitunas y queso",
+    "categoria": "aceitunas",
+    "dieta": ["vegetariana"],
+    "imagen": "assets/img/receta-fusion.jpg",
+    "resumen": [
+      "¡Cremoso, sabroso y lleno de sabor mediterráneo! Perfecto para desayunar, entretener a los invitados o untar en pan crujiente.",
+      "Una crema de queso fresco coronada con nuestras aceitunas aliñadas, guindilla y albahaca."
+    ],
+    "preparacion": "10 min",
+    "coccion": "Sin cocción",
+    "raciones": "4 personas",
+    "ingredientes": [
+      "200 g de queso feta",
+      "2 cucharadas de yogur griego",
+      "1 puñado de aceitunas aliñadas Olibai",
+      "Aceite de oliva virgen extra",
+      "Copos de guindilla y unas hojas de albahaca",
+      "Pan crujiente para acompañar"
+    ],
+    "pasos": [
+      "Tritura el queso feta con el yogur y un chorrito de aceite hasta que quede una crema.",
+      "Extiende la crema en un plato hondo, haciendo un hueco en el centro.",
+      "Coloca encima las aceitunas, la guindilla y la albahaca.",
+      "Termina con un buen hilo de aceite y sirve con el pan tostado."
+    ],
+    "maridaje": "Con un vino blanco fresco o una caña bien tirada."
+  },
+  {
+    "id": "vermut-aceituna-anchoa",
+    "titulo": "Vermut de aceituna y anchoa",
+    "categoria": "aceitunas",
+    "dieta": ["alta-proteina"],
+    "imagen": "assets/img/receta-vermut.jpg",
+    "resumen": [
+      "Una aceituna rellena, un trocito de anchoa y una pipeta de vermut: el aperitivo de toda la vida en un solo bocado.",
+      "Ideal para abrir una comida con amigos o para sorprender en la barra."
+    ],
+    "preparacion": "15 min",
+    "coccion": "Sin cocción",
+    "raciones": "12 bocados",
+    "ingredientes": [
+      "12 aceitunas sin hueso rellenas de anchoa Olibai",
+      "6 filetes de anchoa en aceite",
+      "100 ml de vermut rojo",
+      "12 pipetas o palillos",
+      "Piel de naranja",
+      "Escamas de sal"
+    ],
+    "pasos": [
+      "Corta cada filete de anchoa por la mitad.",
+      "Coloca medio filete sobre cada aceituna y sujétalo con la pipeta o un palillo.",
+      "Rellena las pipetas con el vermut bien frío.",
+      "Ralla un poco de piel de naranja por encima, añade unas escamas de sal y sirve."
+    ],
+    "maridaje": "Con el mismo vermut rojo que pones en la pipeta, con hielo."
+  },
+  {
+    "id": "banderilla-encurtidos",
+    "titulo": "Banderilla de encurtidos",
+    "categoria": "encurtidos",
+    "dieta": ["vegetariana"],
+    "imagen": "assets/img/receta-banderilla.jpg",
+    "resumen": [
+      "Pepinillo, cebolleta, zanahoria, pimiento y aceituna en un palillo: color, crujiente y el punto justo de vinagre.",
+      "Prepara una bandeja grande y deja que cada uno elija la suya."
+    ],
+    "preparacion": "15 min",
+    "coccion": "Sin cocción",
+    "raciones": "12 banderillas",
+    "ingredientes": [
+      "12 pepinillos pequeños Olibai",
+      "12 cebolletas encurtidas Olibai",
+      "Zanahoria encurtida Olibai en rodajas",
+      "12 aceitunas manzanilla sin hueso Olibai",
+      "Tiras de pimiento rojo asado",
+      "12 palillos de brocheta"
+    ],
+    "pasos": [
+      "Escurre bien todos los encurtidos.",
+      "Pincha en cada palillo un pepinillo, una cebolleta, una rodaja de zanahoria, una tira de pimiento y una aceituna.",
+      "Alterna el orden para que la bandeja quede con color.",
+      "Sirve frías; si quieres, añade una anchoa a algunas para quien no sea vegetariano."
+    ],
+    "maridaje": "Con un txakoli frío o un vermut blanco."
+  },
+  {
+    "id": "ensalada-alcachofas-aceitunas-negras",
+    "titulo": "Ensalada de alcachofas y aceitunas negras",
+    "categoria": "conservas",
+    "dieta": ["vegetariana"],
+    "imagen": "assets/img/receta-ensalada.jpg",
+    "resumen": [
+      "Corazones de alcachofa, aceitunas negras, queso fresco y tomate seco: una ensalada de despensa que se monta en cinco minutos.",
+      "Aliñada con el propio aceite de las alcachofas sabe todavía mejor."
+    ],
+    "preparacion": "10 min",
+    "coccion": "Sin cocción",
+    "raciones": "2 personas",
+    "ingredientes": [
+      "1 tarro de alcachofas en conserva Olibai",
+      "1 puñado de aceitunas negras sin hueso Olibai, en rodajas",
+      "100 g de queso fresco o feta en dados",
+      "4 tomates secos en aceite",
+      "1 cebolleta tierna",
+      "Aceite de oliva virgen extra y orégano"
+    ],
+    "pasos": [
+      "Escurre las alcachofas reservando un poco de su jugo y córtalas en cuartos.",
+      "Pica la cebolleta y trocea los tomates secos.",
+      "Mezcla todo en una fuente con las aceitunas y el queso.",
+      "Aliña con el jugo reservado, un chorro de aceite y una pizca de orégano."
+    ],
+    "maridaje": "Con un rosado joven bien frío."
+  },
+  {
+    "id": "patatas-alinadas-piparras",
+    "titulo": "Patatas aliñadas con piparras",
+    "categoria": "encurtidos",
+    "dieta": ["alta-proteina"],
+    "imagen": "assets/img/receta-patatas.jpg",
+    "resumen": [
+      "Patata cocida, bonito en aceite y piparras: un clásico de las barras del norte que se come templado o frío.",
+      "Prepárala con antelación; de un día para otro gana sabor."
+    ],
+    "preparacion": "10 min",
+    "coccion": "20 min",
+    "raciones": "4 personas",
+    "ingredientes": [
+      "4 patatas medianas",
+      "1 lata de bonito en aceite",
+      "12 piparras encurtidas Olibai",
+      "Media cebolla morada",
+      "Perejil fresco",
+      "Aceite de oliva virgen extra, vinagre y sal"
+    ],
+    "pasos": [
+      "Cuece las patatas con piel en agua con sal unos 20 minutos, pélalas y córtalas en trozos.",
+      "Pica la cebolla morada en juliana fina y el perejil.",
+      "Mezcla las patatas templadas con el bonito desmigado, la cebolla y las piparras.",
+      "Aliña con aceite, un chorrito de vinagre y sal, y deja reposar antes de servir."
+    ],
+    "maridaje": "Con una caña o un txakoli."
+  },
+  {
+    "id": "pate-aceitunas-negras",
+    "titulo": "Paté de aceitunas negras",
+    "categoria": "aceitunas",
+    "dieta": ["vegetariana"],
+    "imagen": "assets/img/receta-pate.jpg",
+    "resumen": [
+      "Aceitunas negras, alcaparras, ajo y aceite de oliva triturados hasta conseguir una crema intensa para untar.",
+      "Aguanta una semana en la nevera en un tarro bien cerrado."
+    ],
+    "preparacion": "10 min",
+    "coccion": "Sin cocción",
+    "raciones": "1 tarro pequeño",
+    "ingredientes": [
+      "200 g de aceitunas negras sin hueso Olibai",
+      "1 cucharada de alcaparras",
+      "1 diente de ajo",
+      "Zumo de medio limón",
+      "4 cucharadas de aceite de oliva virgen extra",
+      "Pan tostado para acompañar"
+    ],
+    "pasos": [
+      "Escurre bien las aceitunas y las alcaparras.",
+      "Tritúralas con el ajo y el zumo de limón.",
+      "Añade el aceite poco a poco hasta lograr una textura untable.",
+      "Sirve sobre pan tostado o guárdalo en un tarro cubierto con un poco de aceite."
+    ],
+    "maridaje": "Con un tinto joven o un vermut rojo."
+  },
+  {
+    "id": "tosta-ajos-tomate",
+    "titulo": "Tosta de ajos encurtidos y tomate",
+    "categoria": "encurtidos",
+    "dieta": ["vegetariana"],
+    "imagen": "assets/img/receta-tosta.jpg",
+    "resumen": [
+      "Pan tostado, tomate seco en aceite y nuestros ajos encurtidos, suaves y crujientes, con un par de aceitunas.",
+      "Una tosta rápida para el vermut del domingo."
+    ],
+    "preparacion": "5 min",
+    "coccion": "Sin cocción",
+    "raciones": "4 tostas",
+    "ingredientes": [
+      "4 rebanadas de pan de hogaza",
+      "8 tomates secos en aceite",
+      "1 puñado de ajos encurtidos Olibai",
+      "Aceitunas manzanilla sin hueso Olibai en rodajas",
+      "Orégano y aceite de oliva virgen extra"
+    ],
+    "pasos": [
+      "Tuesta el pan.",
+      "Reparte encima los tomates secos con un poco de su aceite.",
+      "Añade los ajos encurtidos laminados y las rodajas de aceituna.",
+      "Termina con orégano y un hilo de aceite."
+    ],
+    "maridaje": "Con un vermut rojo o un vino blanco seco."
+  }
+]

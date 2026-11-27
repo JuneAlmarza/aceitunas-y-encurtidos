@@ -1,0 +1,2536 @@
+{
+  "tipos": [
+    {
+      "id": "conservas",
+      "nombre": "Conservas"
+    },
+    {
+      "id": "deshidratados",
+      "nombre": "Deshidratados"
+    },
+    {
+      "id": "especias",
+      "nombre": "Especias"
+    }
+  ],
+  "productos": [
+    {
+      "id": "alcachofas",
+      "nombre": "Alcachofas",
+      "precio": "5,80 - 15,90 €",
+      "peso": null,
+      "popularidad": 24,
+      "imagen": "assets/img/alcachofas.jpg",
+      "fotos": 1,
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "Corazones de alcachofa tiernos, en conserva y con un toque de guindilla. Listos para abrir y servir: en el aperitivo, en una ensalada templada, sobre una tostada o acompañando un arroz. Escúrrelas un poco antes de servir y aprovecha su jugo para aliñar.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "alegrias",
+      "nombre": "Alegrías",
+      "precio": "2,95 €",
+      "peso": null,
+      "popularidad": 23,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro pequeño"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "anchoa-cantabrico-santona",
+      "nombre": "Anchoa Cantábrico Santoña",
+      "precio": "14,90 €",
+      "peso": null,
+      "popularidad": 22,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "anchoa-santona",
+      "nombre": "Anchoa Santoña",
+      "precio": "2,30 - 6 €",
+      "peso": null,
+      "popularidad": 21,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Lata"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "bonito-cantabrico-tacos",
+      "nombre": "Bonito Cantábrico Tacos",
+      "precio": "8,90 €",
+      "peso": null,
+      "popularidad": 20,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "bonito-cantabrico-trozos-migas",
+      "nombre": "Bonito Cantábrico Trozos/Migas",
+      "precio": "7,50 €",
+      "peso": null,
+      "popularidad": 19,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "bonito-en-aceite-de-girasol",
+      "nombre": "Bonito en aceite de girasol",
+      "precio": "3,15 - 7,95 €",
+      "peso": null,
+      "popularidad": 18,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "boqueron",
+      "nombre": "Boquerón",
+      "precio": "13,80 €",
+      "peso": null,
+      "popularidad": 17,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarrina 750 gr"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "borraja-riojana",
+      "nombre": "Borraja Riojana",
+      "precio": "2,75 - 6,80 €",
+      "peso": null,
+      "popularidad": 16,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "cardo-rioja",
+      "nombre": "Cardo Rioja",
+      "precio": "2,75 - 6,80 €",
+      "peso": null,
+      "popularidad": 15,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "chicharrillos",
+      "nombre": "Chicharrillos",
+      "precio": "4,95 €",
+      "peso": null,
+      "popularidad": 14,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Lata 40/50 unidades"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "esparragos-muy-gruesos",
+      "nombre": "Espárragos muy gruesos",
+      "precio": "11,95 €",
+      "peso": null,
+      "popularidad": 13,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Lata"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "esparragos-gruesos",
+      "nombre": "Espárragos gruesos",
+      "precio": "6,90 €",
+      "peso": null,
+      "popularidad": 12,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Lata"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "gilda-dulce",
+      "nombre": "Gilda Dulce",
+      "precio": "51 €",
+      "peso": null,
+      "popularidad": 11,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Balde 60 unidades"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "gilda-picante",
+      "nombre": "Gilda Picante",
+      "precio": "51 €",
+      "peso": null,
+      "popularidad": 10,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Balde 60 unidades"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "guindilla-riojana",
+      "nombre": "Guindilla Riojana",
+      "precio": "2,95 €",
+      "peso": null,
+      "popularidad": 9,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro grande"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "gulas",
+      "nombre": "Gulas",
+      "precio": "2,95 - 8,50 €",
+      "peso": null,
+      "popularidad": 8,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "menestra-de-verduras-con-esparrago",
+      "nombre": "Menestra de verduras con espárrago",
+      "precio": "4,50 - 11,95 €",
+      "peso": null,
+      "popularidad": 7,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "melocoton-en-almibar-pelado-a-mano",
+      "nombre": "Melocotón en almibar pelado a mano",
+      "precio": "5,60 - 15,90 €",
+      "peso": null,
+      "popularidad": 6,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "pepino-relleno",
+      "nombre": "Pepino Relleno",
+      "precio": "25 €",
+      "peso": null,
+      "popularidad": 5,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Balde 25 unidades"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "pimiento-entero-extra",
+      "nombre": "Pimiento Entero Extra",
+      "precio": "3,15 - 7,95 €",
+      "peso": null,
+      "popularidad": 4,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "pimiento-entreverado-tiras",
+      "nombre": "Pimiento entreverado tiras",
+      "precio": "2,80 - 6,95 €",
+      "peso": null,
+      "popularidad": 3,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "pimiento-extra-para-rellenar",
+      "nombre": "Pimiento Extra para rellenar",
+      "precio": "4,95 - 13,95 €",
+      "peso": null,
+      "popularidad": 2,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Lata"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "piparra-ibarra",
+      "nombre": "Piparra Ibarra",
+      "precio": "3,50 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro pequeño"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "potxas",
+      "nombre": "Potxas",
+      "precio": "3,80 - 9,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "puerros",
+      "nombre": "Puerros",
+      "precio": "4,50 - 15,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "sal-en-escamas",
+      "nombre": "Sal en escamas",
+      "precio": "4,50 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Caja"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "sardinillas-en-aceite-de-girasol",
+      "nombre": "Sardinillas en aceite de girasol",
+      "precio": "4,95 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Lata 40/50 piezas"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "sardinillas-en-aceite-de-girasol-2",
+      "nombre": "Sardinillas en aceite de girasol",
+      "precio": "2,60 - 6,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Lata 12/16 piezas"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "sardinillas-en-aceite-de-oliva",
+      "nombre": "Sardinillas en aceite de oliva",
+      "precio": "5,35 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Lata 40/50 piezas"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "surimi-de-cangrejo-txaka",
+      "nombre": "Surimi de Cangrejo (txaka)",
+      "precio": "2,95 - 8,50 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Tarro"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "ventresca-de-atun",
+      "nombre": "Ventresca de atún",
+      "precio": "3,75 - 9,80 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Lata"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "yemas-de-esparragos-extra",
+      "nombre": "Yemas de espárragos Extra",
+      "precio": "3,50 - 19,50 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "conservas",
+      "etiquetas": [
+        "Conservas",
+        "Lata"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "albaricoque",
+      "nombre": "Albaricoque",
+      "precio": "22,80 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "arandanos",
+      "nombre": "Arándanos",
+      "precio": "15,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "chufas",
+      "nombre": "Chufas",
+      "precio": "9,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "ciruelas-con-hueso",
+      "nombre": "Ciruelas con hueso",
+      "precio": "10,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "ciruelas-sin-hueso",
+      "nombre": "Ciruelas sin hueso",
+      "precio": "11,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "datil",
+      "nombre": "Dátil",
+      "precio": "18,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "jengibre-dulce",
+      "nombre": "Jengibre Dulce",
+      "precio": "15,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "jengibre-natural",
+      "nombre": "Jengibre Natural",
+      "precio": "18,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "higos",
+      "nombre": "Higos",
+      "precio": "12,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "higos-marinados",
+      "nombre": "Higos Marinados",
+      "precio": "12,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "kiwi",
+      "nombre": "Kiwi",
+      "precio": "14,80 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "mango",
+      "nombre": "Mango",
+      "precio": "17,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "melocoton",
+      "nombre": "Melocotón",
+      "precio": "19,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "pasas-corinto",
+      "nombre": "Pasas Corinto",
+      "precio": "9,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "pomelo",
+      "nombre": "Pomelo",
+      "precio": "17,90 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "deshidratados",
+      "etiquetas": [
+        "Deshidratados"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "pimenton-de-la-vera-dulce-120-gr",
+      "nombre": "Pimentón de la Vera Dulce (120 gr)",
+      "precio": "2,50 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "especias",
+      "etiquetas": [
+        "Especias"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "pimenton-de-la-vera-picante-120-gr",
+      "nombre": "Pimentón de la Vera Picante (120 gr)",
+      "precio": "2,50 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "especias",
+      "etiquetas": [
+        "Especias"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "manzanilla-dulce-45-gr",
+      "nombre": "Manzanilla Dulce (45 gr)",
+      "precio": "2,50 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "especias",
+      "etiquetas": [
+        "Especias"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "te-verde-80-gr",
+      "nombre": "Té verde (80 gr)",
+      "precio": "2,50 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "especias",
+      "etiquetas": [
+        "Especias"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "oregano-45-gr",
+      "nombre": "Orégano (45 gr)",
+      "precio": "2,50 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "especias",
+      "etiquetas": [
+        "Especias"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    },
+    {
+      "id": "canela-en-rama",
+      "nombre": "Canela en rama",
+      "precio": "1,35 €",
+      "peso": null,
+      "popularidad": 1,
+      "imagen": "assets/img/alcachofas.jpg",
+      "tipo": "especias",
+      "etiquetas": [
+        "Especias"
+      ],
+      "descripcion": "De nuestra despensa: seleccionado con el mismo cuidado que nuestras aceitunas, para completar el aperitivo y la cocina de casa. Si tienes dudas sobre cómo usarlo, pregúntanos en el puesto.",
+      "bloques": [
+        {
+          "titulo": "Valores nutricionales",
+          "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+        },
+        {
+          "titulo": "Origen",
+          "texto": "Producto importado y seleccionado por Olibai."
+        },
+        {
+          "titulo": "Recetas",
+          "texto": "Encontrarás ideas para usarlo en Recetas y maridajes."
+        },
+        {
+          "titulo": "Conservación",
+          "texto": "Guárdalo en un lugar fresco y seco; una vez abierto, consúltalo en la etiqueta."
+        }
+      ],
+      "selectores": [
+        {
+          "nombre": "Envase",
+          "opciones": []
+        },
+        {
+          "nombre": "Peso",
+          "opciones": []
+        },
+        {
+          "nombre": "Packs",
+          "opciones": []
+        }
+      ],
+      "ofertas": []
+    }
+  ]
+}

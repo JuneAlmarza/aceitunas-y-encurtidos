@@ -1,0 +1,248 @@
+[
+  {
+    "id": "ajos",
+    "nombre": "Ajos",
+    "precio": "11,90 €",
+    "peso": null,
+    "popularidad": 6,
+    "imagen": "assets/img/ajos.jpg",
+    "descripcion": "Ajos: verdura que compramos fresca y encurtimos nosotros mismos, con paciencia y en su punto justo de acidez, para que llegue crujiente al aperitivo.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Verdura comprada fresca y encurtida en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Sola, en una banderilla o acompañando una buena gilda. Más ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Conservación",
+        "texto": "Una vez abierto, guárdalo en la nevera y siempre cubierto con su líquido."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "cebolleta",
+    "nombre": "Cebolleta",
+    "precio": "7,80 €",
+    "peso": null,
+    "popularidad": 5,
+    "imagen": "assets/img/ajos.jpg",
+    "descripcion": "Cebolleta: verdura que compramos fresca y encurtimos nosotros mismos, con paciencia y en su punto justo de acidez, para que llegue crujiente al aperitivo.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Verdura comprada fresca y encurtida en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Sola, en una banderilla o acompañando una buena gilda. Más ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Conservación",
+        "texto": "Una vez abierto, guárdalo en la nevera y siempre cubierto con su líquido."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "pepino-pequeno",
+    "nombre": "Pepino pequeño",
+    "precio": "7,80 €",
+    "peso": null,
+    "popularidad": 4,
+    "imagen": "assets/img/ajos.jpg",
+    "descripcion": "Pepino pequeño: verdura que compramos fresca y encurtimos nosotros mismos, con paciencia y en su punto justo de acidez, para que llegue crujiente al aperitivo.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Verdura comprada fresca y encurtida en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Sola, en una banderilla o acompañando una buena gilda. Más ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Conservación",
+        "texto": "Una vez abierto, guárdalo en la nevera y siempre cubierto con su líquido."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "zanahoria",
+    "nombre": "Zanahoria",
+    "precio": "7,80 €",
+    "peso": null,
+    "popularidad": 3,
+    "imagen": "assets/img/ajos.jpg",
+    "descripcion": "Zanahoria: verdura que compramos fresca y encurtimos nosotros mismos, con paciencia y en su punto justo de acidez, para que llegue crujiente al aperitivo.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Verdura comprada fresca y encurtida en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Sola, en una banderilla o acompañando una buena gilda. Más ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Conservación",
+        "texto": "Una vez abierto, guárdalo en la nevera y siempre cubierto con su líquido."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "pepino-grande",
+    "nombre": "Pepino grande",
+    "precio": "6,80 €",
+    "peso": null,
+    "popularidad": 2,
+    "imagen": "assets/img/ajos.jpg",
+    "descripcion": "Pepino grande: verdura que compramos fresca y encurtimos nosotros mismos, con paciencia y en su punto justo de acidez, para que llegue crujiente al aperitivo.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Verdura comprada fresca y encurtida en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Sola, en una banderilla o acompañando una buena gilda. Más ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Conservación",
+        "texto": "Una vez abierto, guárdalo en la nevera y siempre cubierto con su líquido."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "coliflor",
+    "nombre": "Coliflor",
+    "precio": "6,80 €",
+    "peso": null,
+    "popularidad": 1,
+    "imagen": "assets/img/ajos.jpg",
+    "descripcion": "Coliflor: verdura que compramos fresca y encurtimos nosotros mismos, con paciencia y en su punto justo de acidez, para que llegue crujiente al aperitivo.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Verdura comprada fresca y encurtida en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Sola, en una banderilla o acompañando una buena gilda. Más ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Conservación",
+        "texto": "Una vez abierto, guárdalo en la nevera y siempre cubierto con su líquido."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  }
+]
