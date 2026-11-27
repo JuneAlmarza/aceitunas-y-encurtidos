@@ -1,0 +1,412 @@
+[
+  {
+    "id": "aceituna",
+    "nombre": "Aceituna",
+    "precio": "7,80 €",
+    "peso": null,
+    "popularidad": 10,
+    "imagen": "assets/img/aceitunas.jpg",
+    "descripcion": "Aceituna: seleccionada en Andalucía y Extremadura y curada sin prisas en nuestra fábrica de Vitoria-Gasteiz, con su tiempo de salmuera y el aliño de la casa. Pruébala en el puesto antes de llevártela.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Aceituna de Andalucía y Extremadura, lavada, desamargada, curada y aliñada en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Perfecta sola, en una gilda o en una banderilla. Encontrarás ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Beneficios",
+        "texto": "Contienen grasas, sobre todo monoinsaturadas como el ácido oleico, el mismo del aceite de oliva. Con moderación forman parte de una alimentación equilibrada."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "aceituna-sin-hueso",
+    "nombre": "Aceituna sin hueso",
+    "precio": "8,80 €",
+    "peso": null,
+    "popularidad": 9,
+    "imagen": "assets/img/aceitunas.jpg",
+    "descripcion": "Aceituna sin hueso: seleccionada en Andalucía y Extremadura y curada sin prisas en nuestra fábrica de Vitoria-Gasteiz, con su tiempo de salmuera y el aliño de la casa. Pruébala en el puesto antes de llevártela.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Aceituna de Andalucía y Extremadura, lavada, desamargada, curada y aliñada en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Perfecta sola, en una gilda o en una banderilla. Encontrarás ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Beneficios",
+        "texto": "Contienen grasas, sobre todo monoinsaturadas como el ácido oleico, el mismo del aceite de oliva. Con moderación forman parte de una alimentación equilibrada."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "aceituna-sin-hueso-rellena-de-anchoa",
+    "nombre": "Aceituna sin hueso rellena de anchoa",
+    "precio": "11,90 €",
+    "peso": null,
+    "popularidad": 8,
+    "imagen": "assets/img/aceitunas.jpg",
+    "descripcion": "Aceituna sin hueso rellena de anchoa: seleccionada en Andalucía y Extremadura y curada sin prisas en nuestra fábrica de Vitoria-Gasteiz, con su tiempo de salmuera y el aliño de la casa. Pruébala en el puesto antes de llevártela.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Aceituna de Andalucía y Extremadura, lavada, desamargada, curada y aliñada en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Perfecta sola, en una gilda o en una banderilla. Encontrarás ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Beneficios",
+        "texto": "Contienen grasas, sobre todo monoinsaturadas como el ácido oleico, el mismo del aceite de oliva. Con moderación forman parte de una alimentación equilibrada."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "manzanilla-de-caceres",
+    "nombre": "Manzanilla de cáceres",
+    "precio": "6,80 €",
+    "peso": null,
+    "popularidad": 7,
+    "imagen": "assets/img/aceitunas.jpg",
+    "descripcion": "Manzanilla de cáceres: seleccionada en Andalucía y Extremadura y curada sin prisas en nuestra fábrica de Vitoria-Gasteiz, con su tiempo de salmuera y el aliño de la casa. Pruébala en el puesto antes de llevártela.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Aceituna de Andalucía y Extremadura, lavada, desamargada, curada y aliñada en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Perfecta sola, en una gilda o en una banderilla. Encontrarás ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Beneficios",
+        "texto": "Contienen grasas, sobre todo monoinsaturadas como el ácido oleico, el mismo del aceite de oliva. Con moderación forman parte de una alimentación equilibrada."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "manzanilla-caceres-natural",
+    "nombre": "Manzanilla cáceres natural",
+    "precio": "7,80 €",
+    "peso": null,
+    "popularidad": 6,
+    "imagen": "assets/img/aceitunas.jpg",
+    "descripcion": "Manzanilla cáceres natural: seleccionada en Andalucía y Extremadura y curada sin prisas en nuestra fábrica de Vitoria-Gasteiz, con su tiempo de salmuera y el aliño de la casa. Pruébala en el puesto antes de llevártela.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Aceituna de Andalucía y Extremadura, lavada, desamargada, curada y aliñada en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Perfecta sola, en una gilda o en una banderilla. Encontrarás ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Beneficios",
+        "texto": "Contienen grasas, sobre todo monoinsaturadas como el ácido oleico, el mismo del aceite de oliva. Con moderación forman parte de una alimentación equilibrada."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "aceituna-aragonesa",
+    "nombre": "Aceituna aragonesa",
+    "precio": "9,90 €",
+    "peso": null,
+    "popularidad": 5,
+    "imagen": "assets/img/aceitunas.jpg",
+    "descripcion": "Aceituna aragonesa: seleccionada en Andalucía y Extremadura y curada sin prisas en nuestra fábrica de Vitoria-Gasteiz, con su tiempo de salmuera y el aliño de la casa. Pruébala en el puesto antes de llevártela.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Aceituna de Andalucía y Extremadura, lavada, desamargada, curada y aliñada en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Perfecta sola, en una gilda o en una banderilla. Encontrarás ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Beneficios",
+        "texto": "Contienen grasas, sobre todo monoinsaturadas como el ácido oleico, el mismo del aceite de oliva. Con moderación forman parte de una alimentación equilibrada."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "aceituna-negra-gorda",
+    "nombre": "Aceituna negra gorda",
+    "precio": "8,80 €",
+    "peso": null,
+    "popularidad": 4,
+    "imagen": "assets/img/aceitunas.jpg",
+    "descripcion": "Aceituna negra gorda: seleccionada en Andalucía y Extremadura y curada sin prisas en nuestra fábrica de Vitoria-Gasteiz, con su tiempo de salmuera y el aliño de la casa. Pruébala en el puesto antes de llevártela.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Aceituna de Andalucía y Extremadura, lavada, desamargada, curada y aliñada en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Perfecta sola, en una gilda o en una banderilla. Encontrarás ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Beneficios",
+        "texto": "Contienen grasas, sobre todo monoinsaturadas como el ácido oleico, el mismo del aceite de oliva. Con moderación forman parte de una alimentación equilibrada."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "aceituna-negra-sin-hueso",
+    "nombre": "Aceituna negra sin hueso",
+    "precio": "9,90 €",
+    "peso": null,
+    "popularidad": 3,
+    "imagen": "assets/img/aceitunas.jpg",
+    "descripcion": "Aceituna negra sin hueso: seleccionada en Andalucía y Extremadura y curada sin prisas en nuestra fábrica de Vitoria-Gasteiz, con su tiempo de salmuera y el aliño de la casa. Pruébala en el puesto antes de llevártela.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Aceituna de Andalucía y Extremadura, lavada, desamargada, curada y aliñada en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Perfecta sola, en una gilda o en una banderilla. Encontrarás ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Beneficios",
+        "texto": "Contienen grasas, sobre todo monoinsaturadas como el ácido oleico, el mismo del aceite de oliva. Con moderación forman parte de una alimentación equilibrada."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "aceituna-de-la-abuela",
+    "nombre": "Aceituna de “La Abuela”",
+    "precio": "8,80 €",
+    "peso": null,
+    "popularidad": 2,
+    "imagen": "assets/img/aceitunas.jpg",
+    "descripcion": "Aceituna de “La Abuela”: seleccionada en Andalucía y Extremadura y curada sin prisas en nuestra fábrica de Vitoria-Gasteiz, con su tiempo de salmuera y el aliño de la casa. Pruébala en el puesto antes de llevártela.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Aceituna de Andalucía y Extremadura, lavada, desamargada, curada y aliñada en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Perfecta sola, en una gilda o en una banderilla. Encontrarás ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Beneficios",
+        "texto": "Contienen grasas, sobre todo monoinsaturadas como el ácido oleico, el mismo del aceite de oliva. Con moderación forman parte de una alimentación equilibrada."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "kimbo",
+    "nombre": "Kimbo",
+    "precio": "12,90 €",
+    "peso": null,
+    "popularidad": 1,
+    "imagen": "assets/img/aceitunas.jpg",
+    "descripcion": "Kimbo: seleccionada en Andalucía y Extremadura y curada sin prisas en nuestra fábrica de Vitoria-Gasteiz, con su tiempo de salmuera y el aliño de la casa. Pruébala en el puesto antes de llevártela.",
+    "bloques": [
+      {
+        "titulo": "Valores nutricionales",
+        "texto": "Consulta la etiqueta del envase o pregúntanos en el puesto."
+      },
+      {
+        "titulo": "Origen",
+        "texto": "Aceituna de Andalucía y Extremadura, lavada, desamargada, curada y aliñada en nuestra fábrica de Vitoria-Gasteiz."
+      },
+      {
+        "titulo": "Recetas",
+        "texto": "Perfecta sola, en una gilda o en una banderilla. Encontrarás ideas en Recetas y maridajes."
+      },
+      {
+        "titulo": "Beneficios",
+        "texto": "Contienen grasas, sobre todo monoinsaturadas como el ácido oleico, el mismo del aceite de oliva. Con moderación forman parte de una alimentación equilibrada."
+      }
+    ],
+    "selectores": [
+      {
+        "nombre": "Envase",
+        "opciones": []
+      },
+      {
+        "nombre": "Peso",
+        "opciones": []
+      },
+      {
+        "nombre": "Packs",
+        "opciones": []
+      }
+    ]
+  }
+]
